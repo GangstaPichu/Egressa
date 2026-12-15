@@ -1,0 +1,18 @@
+Hero "photo" materials — source assets are CC0 (public domain) from ambientCG.com:
+  level0-wall   : derived from "Plaster001" — backrooms yellow.
+  level0-floor  : derived from "Carpet013" — muted office tan.
+  level2-floor  : derived from "MetalPlates006" — warm-grey diamond-plate steel (metallic).
+  level34-wall  : derived from "Concrete036" — dark damp green-grey sewer concrete.
+  level34-floor : derived from "PavingStones070" — mossy wet cobblestone.
+  fe-wall       : derived from "Concrete034" — dark neutral fire-exit concrete.
+  level37-wall  : derived from "Tiles107" — clean white square poolroom tile.
+  level37-floor : derived from "Tiles094" — off-white ceramic, worn/broken tiles.
+Each hero packs the source maps into the engine's formats (Milestone 218/221):
+  <name>.png    : RGB albedo (1024, ambient occlusion baked in) + authored height in alpha.
+  <name>.rm.png : R = roughness, G = metallic (512).
+  <name>.n.png  : RGB = the source tangent-space normal (real photoscanned relief), A = AO (512).
+Color maps are tinted to each theme's palette; displacement/normal/AO/roughness are the source
+maps re-derived and downscaled for this project.
+ambientCG assets are released under the Creative Commons CC0 1.0 Universal license
+(https://creativecommons.org/publicdomain/zero/1.0/) — no attribution required, included
+here as courtesy.

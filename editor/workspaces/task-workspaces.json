@@ -1,0 +1,601 @@
+{
+ "version": 1,
+ "name": "Task workspaces (example set; edit or delete freely, nothing depends on it)",
+ "workspaces": [
+  {
+   "id": "level",
+   "label": "Level",
+   "key": "Ctrl+1",
+   "pages": [
+    {
+     "name": "Build",
+     "tab": "3D",
+     "viewport": "3d",
+     "layout": {
+      "split": "h",
+      "sizes": [
+       0.33,
+       0.42,
+       0.25
+      ],
+      "children": [
+       {
+        "panels": [
+         "3d.sidebar"
+        ]
+       },
+       {
+        "panels": [
+         "3d.viewport"
+        ]
+       },
+       {
+        "panels": [
+         "3d.panel"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Scene",
+     "tab": "3D",
+     "viewport": "3d",
+     "layout": {
+      "split": "h",
+      "sizes": [
+       0.22,
+       0.48,
+       0.3
+      ],
+      "children": [
+       {
+        "panels": [
+         "scene-tree"
+        ]
+       },
+       {
+        "panels": [
+         "3d.viewport"
+        ]
+       },
+       {
+        "panels": [
+         "inspector"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "materials",
+   "label": "Materials",
+   "key": "Ctrl+2",
+   "pages": [
+    {
+     "name": "Material workspace",
+     "tab": "VISUALS",
+     "viewport": "none",
+     "layout": {
+      "panels": [
+       "window.material"
+      ]
+     }
+    },
+    {
+     "name": "Visuals",
+     "tab": "VISUALS",
+     "viewport": "none",
+     "layout": {
+      "split": "h",
+      "sizes": [
+       0.33,
+       0.42,
+       0.25
+      ],
+      "children": [
+       {
+        "panels": [
+         "visuals.sidebar"
+        ]
+       },
+       {
+        "panels": [
+         "visuals.viewport"
+        ]
+       },
+       {
+        "panels": [
+         "visuals.panel"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "art2d",
+   "label": "2D Art",
+   "key": "Ctrl+3",
+   "pages": [
+    {
+     "name": "Tiles",
+     "tab": "2D",
+     "viewport": "2d",
+     "layout": {
+      "split": "h",
+      "sizes": [
+       0.33,
+       0.42,
+       0.25
+      ],
+      "children": [
+       {
+        "panels": [
+         "2d.sidebar"
+        ]
+       },
+       {
+        "panels": [
+         "2d.viewport"
+        ]
+       },
+       {
+        "panels": [
+         "2d.panel"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Objects",
+     "tab": "2D",
+     "viewport": "2d",
+     "layout": {
+      "split": "h",
+      "sizes": [
+       0.22,
+       0.48,
+       0.3
+      ],
+      "children": [
+       {
+        "panels": [
+         "scene-tree"
+        ]
+       },
+       {
+        "panels": [
+         "2d.viewport"
+        ]
+       },
+       {
+        "panels": [
+         "inspector"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Pixel canvas",
+     "tab": "2D",
+     "viewport": "none",
+     "layout": {
+      "split": "h",
+      "sizes": [
+       0.33,
+       0.67
+      ],
+      "children": [
+       {
+        "panels": [
+         "2d.sidebar"
+        ]
+       },
+       {
+        "panels": [
+         "window.pixel-canvas"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Tilesets and sprites",
+     "tab": "2D",
+     "viewport": "none",
+     "layout": {
+      "split": "h",
+      "sizes": [
+       0.55,
+       0.45
+      ],
+      "children": [
+       {
+        "panels": [
+         "window.tileset"
+        ]
+       },
+       {
+        "panels": [
+         "window.sprite-anim"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Palettes",
+     "tab": "2D",
+     "viewport": "none",
+     "layout": {
+      "panels": [
+       "window.palettes"
+      ]
+     }
+    },
+    {
+     "name": "Normal maps and fonts",
+     "tab": "2D",
+     "viewport": "none",
+     "layout": {
+      "split": "h",
+      "sizes": [
+       0.5,
+       0.5
+      ],
+      "children": [
+       {
+        "panels": [
+         "window.normal-maps"
+        ]
+       },
+       {
+        "panels": [
+         "window.fonts"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "World map",
+     "tab": "2D",
+     "viewport": "none",
+     "layout": {
+      "panels": [
+       "window.world-map"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "logic",
+   "label": "Logic",
+   "key": "Ctrl+4",
+   "pages": [
+    {
+     "name": "Scripts",
+     "tab": "SCRIPTS",
+     "viewport": "none",
+     "layout": {
+      "split": "h",
+      "sizes": [
+       0.33,
+       0.42,
+       0.25
+      ],
+      "children": [
+       {
+        "panels": [
+         "scripts.sidebar"
+        ]
+       },
+       {
+        "panels": [
+         "scripts.viewport"
+        ]
+       },
+       {
+        "panels": [
+         "scripts.panel"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Event sheets",
+     "viewport": "none",
+     "layout": {
+      "panels": [
+       "window.sheets"
+      ]
+     }
+    },
+    {
+     "name": "Quests",
+     "viewport": "none",
+     "layout": {
+      "panels": [
+       "window.quests"
+      ]
+     }
+    },
+    {
+     "name": "Dialogue",
+     "tab": "DIALOGUE",
+     "viewport": "none",
+     "layout": {
+      "split": "h",
+      "sizes": [
+       0.33,
+       0.42,
+       0.25
+      ],
+      "children": [
+       {
+        "panels": [
+         "dialogue.sidebar"
+        ]
+       },
+       {
+        "panels": [
+         "dialogue.viewport"
+        ]
+       },
+       {
+        "panels": [
+         "dialogue.panel"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Timeline",
+     "viewport": "none",
+     "layout": {
+      "panels": [
+       "window.timeline"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "audio",
+   "label": "Audio",
+   "key": "Ctrl+5",
+   "pages": [
+    {
+     "name": "Sound",
+     "tab": "AUDIO",
+     "viewport": "none",
+     "layout": {
+      "split": "h",
+      "sizes": [
+       0.33,
+       0.42,
+       0.25
+      ],
+      "children": [
+       {
+        "panels": [
+         "audio.sidebar"
+        ]
+       },
+       {
+        "panels": [
+         "audio.viewport"
+        ]
+       },
+       {
+        "panels": [
+         "audio.panel"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Music",
+     "tab": "MUSIC",
+     "viewport": "none",
+     "layout": {
+      "split": "h",
+      "sizes": [
+       0.33,
+       0.42,
+       0.25
+      ],
+      "children": [
+       {
+        "panels": [
+         "music.sidebar"
+        ]
+       },
+       {
+        "panels": [
+         "music.viewport"
+        ]
+       },
+       {
+        "panels": [
+         "music.panel"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "characters",
+   "label": "Characters",
+   "key": "Ctrl+6",
+   "pages": [
+    {
+     "name": "Characters",
+     "tab": "CHARACTERS",
+     "viewport": "none",
+     "layout": {
+      "split": "h",
+      "sizes": [
+       0.33,
+       0.42,
+       0.25
+      ],
+      "children": [
+       {
+        "panels": [
+         "characters.sidebar"
+        ]
+       },
+       {
+        "panels": [
+         "characters.viewport"
+        ]
+       },
+       {
+        "panels": [
+         "characters.panel"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Instances",
+     "tab": "INSTANCES",
+     "viewport": "none",
+     "layout": {
+      "split": "h",
+      "sizes": [
+       0.33,
+       0.42,
+       0.25
+      ],
+      "children": [
+       {
+        "panels": [
+         "instances.sidebar"
+        ]
+       },
+       {
+        "panels": [
+         "instances.viewport"
+        ]
+       },
+       {
+        "panels": [
+         "instances.panel"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "project",
+   "label": "Project",
+   "key": "Ctrl+7",
+   "pages": [
+    {
+     "name": "Settings",
+     "viewport": "none",
+     "layout": {
+      "panels": [
+       "window.settings"
+      ]
+     }
+    },
+    {
+     "name": "Game data",
+     "viewport": "none",
+     "layout": {
+      "panels": [
+       "window.inventory"
+      ]
+     }
+    },
+    {
+     "name": "Input",
+     "viewport": "none",
+     "layout": {
+      "panels": [
+       "window.input"
+      ]
+     }
+    },
+    {
+     "name": "Import",
+     "viewport": "none",
+     "layout": {
+      "panels": [
+       "window.import-tiled",
+       "window.import-ldtk",
+       "window.import-aseprite",
+       "window.import-report"
+      ]
+     }
+    },
+    {
+     "name": "Changelog",
+     "viewport": "none",
+     "layout": {
+      "panels": [
+       "window.changelog"
+      ]
+     }
+    },
+    {
+     "name": "Performance",
+     "viewport": "none",
+     "layout": {
+      "panels": [
+       "window.performance"
+      ]
+     }
+    },
+    {
+     "name": "Game UI",
+     "tab": "UI",
+     "viewport": "none",
+     "layout": {
+      "split": "h",
+      "sizes": [
+       0.33,
+       0.42,
+       0.25
+      ],
+      "children": [
+       {
+        "panels": [
+         "ui.sidebar"
+        ]
+       },
+       {
+        "panels": [
+         "ui.viewport"
+        ]
+       },
+       {
+        "panels": [
+         "ui.panel"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

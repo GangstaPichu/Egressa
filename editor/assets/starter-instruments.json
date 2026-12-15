@@ -1,0 +1,963 @@
+[
+  {
+    "name": "Kick",
+    "durationSeconds": 0.35,
+    "loop": false,
+    "loopSettleSeconds": 0.0,
+    "normalizePeak": 0.9,
+    "layers": [
+      {
+        "label": "thump",
+        "source": "sine",
+        "freqStart": 150.0,
+        "freqEnd": 45.0,
+        "filter1": {
+          "shape": "lowpass",
+          "freq": 200.0,
+          "q": 0.7,
+          "gainDb": 0.0
+        },
+        "filter2": {
+          "shape": "none",
+          "freq": 1000.0,
+          "q": 1.0,
+          "gainDb": 0.0
+        },
+        "startFrac": 0.0,
+        "lengthFrac": 1.0,
+        "attackFrac": 0.001,
+        "releaseFrac": 0.3,
+        "decayExponent": 2.5,
+        "tremoloHz": 0.0,
+        "tremoloDepth": 0.0,
+        "lfoShape": "sine",
+        "lfoRateHz": 0.0,
+        "lfoDepth": 0.0,
+        "lfoTarget": "gain",
+        "fmModShape": "sine",
+        "fmRatio": 1.0,
+        "fmIndex": 0.0,
+        "sampleName": "",
+        "gain": 1.0,
+        "pan": 0.0
+      }
+    ],
+    "sendEffect": {
+      "distortionEnabled": true,
+      "distortionDrive": 0.15,
+      "distortionMix": 0.25,
+      "delayEnabled": false,
+      "delayTimeSeconds": 0.25,
+      "delayFeedback": 0.35,
+      "delayMix": 0.3,
+      "reverbEnabled": false,
+      "reverbSize": 0.5,
+      "reverbDamping": 0.5,
+      "reverbMix": 0.3
+    }
+  },
+  {
+    "name": "Snare",
+    "durationSeconds": 0.25,
+    "loop": false,
+    "loopSettleSeconds": 0.0,
+    "normalizePeak": 0.85,
+    "layers": [
+      {
+        "label": "buzz",
+        "source": "noise",
+        "freqStart": 220.0,
+        "freqEnd": 220.0,
+        "filter1": {
+          "shape": "bandpass",
+          "freq": 2500.0,
+          "q": 0.8,
+          "gainDb": 0.0
+        },
+        "filter2": {
+          "shape": "none",
+          "freq": 1000.0,
+          "q": 1.0,
+          "gainDb": 0.0
+        },
+        "startFrac": 0.0,
+        "lengthFrac": 1.0,
+        "attackFrac": 0.001,
+        "releaseFrac": 0.15,
+        "decayExponent": 2.0,
+        "tremoloHz": 0.0,
+        "tremoloDepth": 0.0,
+        "lfoShape": "sine",
+        "lfoRateHz": 0.0,
+        "lfoDepth": 0.0,
+        "lfoTarget": "gain",
+        "fmModShape": "sine",
+        "fmRatio": 1.0,
+        "fmIndex": 0.0,
+        "sampleName": "",
+        "gain": 0.8,
+        "pan": 0.0
+      },
+      {
+        "label": "body",
+        "source": "triangle",
+        "freqStart": 180.0,
+        "freqEnd": 180.0,
+        "filter1": {
+          "shape": "lowpass",
+          "freq": 400.0,
+          "q": 0.7,
+          "gainDb": 0.0
+        },
+        "filter2": {
+          "shape": "none",
+          "freq": 1000.0,
+          "q": 1.0,
+          "gainDb": 0.0
+        },
+        "startFrac": 0.0,
+        "lengthFrac": 1.0,
+        "attackFrac": 0.001,
+        "releaseFrac": 0.08,
+        "decayExponent": 3.0,
+        "tremoloHz": 0.0,
+        "tremoloDepth": 0.0,
+        "lfoShape": "sine",
+        "lfoRateHz": 0.0,
+        "lfoDepth": 0.0,
+        "lfoTarget": "gain",
+        "fmModShape": "sine",
+        "fmRatio": 1.0,
+        "fmIndex": 0.0,
+        "sampleName": "",
+        "gain": 0.5,
+        "pan": 0.0
+      }
+    ],
+    "sendEffect": {
+      "distortionEnabled": false,
+      "distortionDrive": 0.5,
+      "distortionMix": 1.0,
+      "delayEnabled": false,
+      "delayTimeSeconds": 0.25,
+      "delayFeedback": 0.35,
+      "delayMix": 0.3,
+      "reverbEnabled": true,
+      "reverbSize": 0.2,
+      "reverbDamping": 0.6,
+      "reverbMix": 0.12
+    }
+  },
+  {
+    "name": "Hihat Closed",
+    "durationSeconds": 0.08,
+    "loop": false,
+    "loopSettleSeconds": 0.0,
+    "normalizePeak": 0.7,
+    "layers": [
+      {
+        "label": "tick",
+        "source": "noise",
+        "freqStart": 220.0,
+        "freqEnd": 220.0,
+        "filter1": {
+          "shape": "bandpass",
+          "freq": 9000.0,
+          "q": 0.9,
+          "gainDb": 0.0
+        },
+        "filter2": {
+          "shape": "none",
+          "freq": 1000.0,
+          "q": 1.0,
+          "gainDb": 0.0
+        },
+        "startFrac": 0.0,
+        "lengthFrac": 1.0,
+        "attackFrac": 0.001,
+        "releaseFrac": 0.05,
+        "decayExponent": 4.0,
+        "tremoloHz": 0.0,
+        "tremoloDepth": 0.0,
+        "lfoShape": "sine",
+        "lfoRateHz": 0.0,
+        "lfoDepth": 0.0,
+        "lfoTarget": "gain",
+        "fmModShape": "sine",
+        "fmRatio": 1.0,
+        "fmIndex": 0.0,
+        "sampleName": "",
+        "gain": 0.6,
+        "pan": 0.15
+      }
+    ],
+    "sendEffect": {
+      "distortionEnabled": false,
+      "distortionDrive": 0.5,
+      "distortionMix": 1.0,
+      "delayEnabled": false,
+      "delayTimeSeconds": 0.25,
+      "delayFeedback": 0.35,
+      "delayMix": 0.3,
+      "reverbEnabled": false,
+      "reverbSize": 0.5,
+      "reverbDamping": 0.5,
+      "reverbMix": 0.3
+    }
+  },
+  {
+    "name": "Hihat Open",
+    "durationSeconds": 0.5,
+    "loop": false,
+    "loopSettleSeconds": 0.0,
+    "normalizePeak": 0.7,
+    "layers": [
+      {
+        "label": "sizzle",
+        "source": "noise",
+        "freqStart": 220.0,
+        "freqEnd": 220.0,
+        "filter1": {
+          "shape": "bandpass",
+          "freq": 8500.0,
+          "q": 0.7,
+          "gainDb": 0.0
+        },
+        "filter2": {
+          "shape": "none",
+          "freq": 1000.0,
+          "q": 1.0,
+          "gainDb": 0.0
+        },
+        "startFrac": 0.0,
+        "lengthFrac": 1.0,
+        "attackFrac": 0.001,
+        "releaseFrac": 0.4,
+        "decayExponent": 1.5,
+        "tremoloHz": 0.0,
+        "tremoloDepth": 0.0,
+        "lfoShape": "sine",
+        "lfoRateHz": 0.0,
+        "lfoDepth": 0.0,
+        "lfoTarget": "gain",
+        "fmModShape": "sine",
+        "fmRatio": 1.0,
+        "fmIndex": 0.0,
+        "sampleName": "",
+        "gain": 0.55,
+        "pan": 0.15
+      }
+    ],
+    "sendEffect": {
+      "distortionEnabled": false,
+      "distortionDrive": 0.5,
+      "distortionMix": 1.0,
+      "delayEnabled": false,
+      "delayTimeSeconds": 0.25,
+      "delayFeedback": 0.35,
+      "delayMix": 0.3,
+      "reverbEnabled": false,
+      "reverbSize": 0.5,
+      "reverbDamping": 0.5,
+      "reverbMix": 0.3
+    }
+  },
+  {
+    "name": "Clap",
+    "durationSeconds": 0.3,
+    "loop": false,
+    "loopSettleSeconds": 0.0,
+    "normalizePeak": 0.85,
+    "layers": [
+      {
+        "label": "hit1",
+        "source": "noise",
+        "freqStart": 220.0,
+        "freqEnd": 220.0,
+        "filter1": {
+          "shape": "bandpass",
+          "freq": 2000.0,
+          "q": 0.8,
+          "gainDb": 0.0
+        },
+        "filter2": {
+          "shape": "none",
+          "freq": 1000.0,
+          "q": 1.0,
+          "gainDb": 0.0
+        },
+        "startFrac": 0.0,
+        "lengthFrac": 0.5,
+        "attackFrac": 0.001,
+        "releaseFrac": 0.25,
+        "decayExponent": 2.0,
+        "tremoloHz": 0.0,
+        "tremoloDepth": 0.0,
+        "lfoShape": "sine",
+        "lfoRateHz": 0.0,
+        "lfoDepth": 0.0,
+        "lfoTarget": "gain",
+        "fmModShape": "sine",
+        "fmRatio": 1.0,
+        "fmIndex": 0.0,
+        "sampleName": "",
+        "gain": 0.55,
+        "pan": 0.0
+      },
+      {
+        "label": "hit2",
+        "source": "noise",
+        "freqStart": 220.0,
+        "freqEnd": 220.0,
+        "filter1": {
+          "shape": "bandpass",
+          "freq": 2000.0,
+          "q": 0.8,
+          "gainDb": 0.0
+        },
+        "filter2": {
+          "shape": "none",
+          "freq": 1000.0,
+          "q": 1.0,
+          "gainDb": 0.0
+        },
+        "startFrac": 0.06,
+        "lengthFrac": 0.5,
+        "attackFrac": 0.001,
+        "releaseFrac": 0.25,
+        "decayExponent": 2.0,
+        "tremoloHz": 0.0,
+        "tremoloDepth": 0.0,
+        "lfoShape": "sine",
+        "lfoRateHz": 0.0,
+        "lfoDepth": 0.0,
+        "lfoTarget": "gain",
+        "fmModShape": "sine",
+        "fmRatio": 1.0,
+        "fmIndex": 0.0,
+        "sampleName": "",
+        "gain": 0.55,
+        "pan": 0.0
+      },
+      {
+        "label": "tail",
+        "source": "noise",
+        "freqStart": 220.0,
+        "freqEnd": 220.0,
+        "filter1": {
+          "shape": "bandpass",
+          "freq": 1800.0,
+          "q": 0.7,
+          "gainDb": 0.0
+        },
+        "filter2": {
+          "shape": "none",
+          "freq": 1000.0,
+          "q": 1.0,
+          "gainDb": 0.0
+        },
+        "startFrac": 0.12,
+        "lengthFrac": 0.7,
+        "attackFrac": 0.001,
+        "releaseFrac": 0.4,
+        "decayExponent": 1.5,
+        "tremoloHz": 0.0,
+        "tremoloDepth": 0.0,
+        "lfoShape": "sine",
+        "lfoRateHz": 0.0,
+        "lfoDepth": 0.0,
+        "lfoTarget": "gain",
+        "fmModShape": "sine",
+        "fmRatio": 1.0,
+        "fmIndex": 0.0,
+        "sampleName": "",
+        "gain": 0.6,
+        "pan": 0.0
+      }
+    ],
+    "sendEffect": {
+      "distortionEnabled": false,
+      "distortionDrive": 0.5,
+      "distortionMix": 1.0,
+      "delayEnabled": false,
+      "delayTimeSeconds": 0.25,
+      "delayFeedback": 0.35,
+      "delayMix": 0.3,
+      "reverbEnabled": true,
+      "reverbSize": 0.25,
+      "reverbDamping": 0.5,
+      "reverbMix": 0.15
+    }
+  },
+  {
+    "name": "Bass",
+    "durationSeconds": 2.0,
+    "loop": false,
+    "loopSettleSeconds": 0.0,
+    "normalizePeak": 0.85,
+    "layers": [
+      {
+        "label": "sub",
+        "source": "triangle",
+        "freqStart": 73.42,
+        "freqEnd": 73.42,
+        "filter1": {
+          "shape": "lowpass",
+          "freq": 350.0,
+          "q": 0.6,
+          "gainDb": 0.0
+        },
+        "filter2": {
+          "shape": "none",
+          "freq": 1000.0,
+          "q": 1.0,
+          "gainDb": 0.0
+        },
+        "startFrac": 0.0,
+        "lengthFrac": 1.0,
+        "attackFrac": 0.02,
+        "releaseFrac": 0.25,
+        "decayExponent": 0.5,
+        "tremoloHz": 0.0,
+        "tremoloDepth": 0.0,
+        "lfoShape": "sine",
+        "lfoRateHz": 0.0,
+        "lfoDepth": 0.0,
+        "lfoTarget": "gain",
+        "fmModShape": "sine",
+        "fmRatio": 1.0,
+        "fmIndex": 0.0,
+        "sampleName": "",
+        "gain": 0.8,
+        "pan": 0.0
+      }
+    ],
+    "sendEffect": {
+      "distortionEnabled": true,
+      "distortionDrive": 0.12,
+      "distortionMix": 0.3,
+      "delayEnabled": false,
+      "delayTimeSeconds": 0.25,
+      "delayFeedback": 0.35,
+      "delayMix": 0.3,
+      "reverbEnabled": false,
+      "reverbSize": 0.5,
+      "reverbDamping": 0.5,
+      "reverbMix": 0.3
+    }
+  },
+  {
+    "name": "Pad",
+    "durationSeconds": 3.0,
+    "loop": false,
+    "loopSettleSeconds": 0.0,
+    "normalizePeak": 0.7,
+    "layers": [
+      {
+        "label": "wash",
+        "source": "sawtooth",
+        "freqStart": 146.83,
+        "freqEnd": 146.83,
+        "filter1": {
+          "shape": "lowpass",
+          "freq": 1200.0,
+          "q": 0.7,
+          "gainDb": 0.0
+        },
+        "filter2": {
+          "shape": "none",
+          "freq": 1000.0,
+          "q": 1.0,
+          "gainDb": 0.0
+        },
+        "startFrac": 0.0,
+        "lengthFrac": 1.0,
+        "attackFrac": 0.3,
+        "releaseFrac": 0.3,
+        "decayExponent": 0.0,
+        "tremoloHz": 3.0,
+        "tremoloDepth": 0.1,
+        "lfoShape": "sine",
+        "lfoRateHz": 0.0,
+        "lfoDepth": 0.0,
+        "lfoTarget": "gain",
+        "fmModShape": "sine",
+        "fmRatio": 1.0,
+        "fmIndex": 0.0,
+        "sampleName": "",
+        "gain": 0.55,
+        "pan": 0.0
+      }
+    ],
+    "sendEffect": {
+      "distortionEnabled": false,
+      "distortionDrive": 0.5,
+      "distortionMix": 1.0,
+      "delayEnabled": false,
+      "delayTimeSeconds": 0.25,
+      "delayFeedback": 0.35,
+      "delayMix": 0.3,
+      "reverbEnabled": true,
+      "reverbSize": 0.6,
+      "reverbDamping": 0.5,
+      "reverbMix": 0.3
+    }
+  },
+  {
+    "name": "Pluck",
+    "durationSeconds": 1.0,
+    "loop": false,
+    "loopSettleSeconds": 0.0,
+    "normalizePeak": 0.85,
+    "layers": [
+      {
+        "label": "bell",
+        "source": "sine",
+        "freqStart": 440.0,
+        "freqEnd": 440.0,
+        "filter1": {
+          "shape": "lowpass",
+          "freq": 3500.0,
+          "q": 0.7,
+          "gainDb": 0.0
+        },
+        "filter2": {
+          "shape": "none",
+          "freq": 1000.0,
+          "q": 1.0,
+          "gainDb": 0.0
+        },
+        "startFrac": 0.0,
+        "lengthFrac": 1.0,
+        "attackFrac": 0.005,
+        "releaseFrac": 0.05,
+        "decayExponent": 3.0,
+        "tremoloHz": 0.0,
+        "tremoloDepth": 0.0,
+        "lfoShape": "sine",
+        "lfoRateHz": 0.0,
+        "lfoDepth": 0.0,
+        "lfoTarget": "gain",
+        "fmModShape": "sine",
+        "fmRatio": 2.0,
+        "fmIndex": 0.8,
+        "sampleName": "",
+        "gain": 0.85,
+        "pan": 0.0
+      }
+    ],
+    "sendEffect": {
+      "distortionEnabled": false,
+      "distortionDrive": 0.5,
+      "distortionMix": 1.0,
+      "delayEnabled": true,
+      "delayTimeSeconds": 0.3,
+      "delayFeedback": 0.25,
+      "delayMix": 0.15,
+      "reverbEnabled": true,
+      "reverbSize": 0.35,
+      "reverbDamping": 0.5,
+      "reverbMix": 0.18
+    }
+  },
+  {
+    "name": "Kalimba (VCSL)",
+    "durationSeconds": 0.9,
+    "normalizePeak": 0.9,
+    "sustainedByNoteLength": false,
+    "layers": [
+      {
+        "label": "Kalimba (VCSL)",
+        "gain": 1.0,
+        "sampleZones": [
+          {
+            "sampleName": "kalimba_B2_a",
+            "rootSemitone": -13,
+            "lowSemitone": -60,
+            "highSemitone": -12
+          },
+          {
+            "sampleName": "kalimba_Cs3_a",
+            "rootSemitone": -11,
+            "lowSemitone": -11,
+            "highSemitone": -10
+          },
+          {
+            "sampleName": "kalimba_Ds3_a",
+            "rootSemitone": -9,
+            "lowSemitone": -9,
+            "highSemitone": -8,
+            "sampleVariants": [
+              "kalimba_Ds3_a",
+              "kalimba_Ds3_b"
+            ]
+          },
+          {
+            "sampleName": "kalimba_Fs3_a",
+            "rootSemitone": -6,
+            "lowSemitone": -7,
+            "highSemitone": -5,
+            "sampleVariants": [
+              "kalimba_Fs3_a",
+              "kalimba_Fs3_b"
+            ]
+          },
+          {
+            "sampleName": "kalimba_Gs3_a",
+            "rootSemitone": -4,
+            "lowSemitone": -4,
+            "highSemitone": -3,
+            "sampleVariants": [
+              "kalimba_Gs3_a",
+              "kalimba_Gs3_b"
+            ]
+          },
+          {
+            "sampleName": "kalimba_B3_a",
+            "rootSemitone": -1,
+            "lowSemitone": -2,
+            "highSemitone": 0,
+            "sampleVariants": [
+              "kalimba_B3_a",
+              "kalimba_B3_b"
+            ]
+          },
+          {
+            "sampleName": "kalimba_Cs4_a",
+            "rootSemitone": 1,
+            "lowSemitone": 1,
+            "highSemitone": 2
+          },
+          {
+            "sampleName": "kalimba_Ds4_a",
+            "rootSemitone": 3,
+            "lowSemitone": 3,
+            "highSemitone": 4
+          },
+          {
+            "sampleName": "kalimba_Fs4_a",
+            "rootSemitone": 6,
+            "lowSemitone": 5,
+            "highSemitone": 7
+          },
+          {
+            "sampleName": "kalimba_A4_a",
+            "rootSemitone": 9,
+            "lowSemitone": 8,
+            "highSemitone": 10
+          },
+          {
+            "sampleName": "kalimba_B4_a",
+            "rootSemitone": 11,
+            "lowSemitone": 11,
+            "highSemitone": 67
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Glockenspiel",
+    "durationSeconds": 0.9,
+    "normalizePeak": 0.9,
+    "sustainedByNoteLength": false,
+    "layers": [
+      {
+        "label": "Glockenspiel",
+        "gain": 1.0,
+        "sampleZones": [
+          {
+            "sampleName": "glock_G4",
+            "rootSemitone": 7,
+            "lowSemitone": -60,
+            "highSemitone": 9
+          },
+          {
+            "sampleName": "glock_C5",
+            "rootSemitone": 12,
+            "lowSemitone": 10,
+            "highSemitone": 15
+          },
+          {
+            "sampleName": "glock_G5",
+            "rootSemitone": 19,
+            "lowSemitone": 16,
+            "highSemitone": 21
+          },
+          {
+            "sampleName": "glock_C6",
+            "rootSemitone": 24,
+            "lowSemitone": 22,
+            "highSemitone": 27
+          },
+          {
+            "sampleName": "glock_G6",
+            "rootSemitone": 31,
+            "lowSemitone": 28,
+            "highSemitone": 33
+          },
+          {
+            "sampleName": "glock_C7",
+            "rootSemitone": 36,
+            "lowSemitone": 34,
+            "highSemitone": 67
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Marimba",
+    "durationSeconds": 0.9,
+    "normalizePeak": 0.9,
+    "sustainedByNoteLength": false,
+    "layers": [
+      {
+        "label": "Marimba",
+        "gain": 1.0,
+        "sampleZones": [
+          {
+            "sampleName": "marimba_F1",
+            "rootSemitone": -31,
+            "lowSemitone": -60,
+            "highSemitone": -28
+          },
+          {
+            "sampleName": "marimba_C2",
+            "rootSemitone": -24,
+            "lowSemitone": -27,
+            "highSemitone": -21
+          },
+          {
+            "sampleName": "marimba_G2",
+            "rootSemitone": -17,
+            "lowSemitone": -20,
+            "highSemitone": -15
+          },
+          {
+            "sampleName": "marimba_B2",
+            "rootSemitone": -13,
+            "lowSemitone": -14,
+            "highSemitone": -10
+          },
+          {
+            "sampleName": "marimba_F3",
+            "rootSemitone": -7,
+            "lowSemitone": -9,
+            "highSemitone": -4
+          },
+          {
+            "sampleName": "marimba_C4",
+            "rootSemitone": 0,
+            "lowSemitone": -3,
+            "highSemitone": 3
+          },
+          {
+            "sampleName": "marimba_G4",
+            "rootSemitone": 7,
+            "lowSemitone": 4,
+            "highSemitone": 9
+          },
+          {
+            "sampleName": "marimba_B4",
+            "rootSemitone": 11,
+            "lowSemitone": 10,
+            "highSemitone": 14
+          },
+          {
+            "sampleName": "marimba_F5",
+            "rootSemitone": 17,
+            "lowSemitone": 15,
+            "highSemitone": 20
+          },
+          {
+            "sampleName": "marimba_C6",
+            "rootSemitone": 24,
+            "lowSemitone": 21,
+            "highSemitone": 67
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Concert Harp",
+    "durationSeconds": 0.9,
+    "normalizePeak": 0.9,
+    "sustainedByNoteLength": false,
+    "layers": [
+      {
+        "label": "Concert Harp",
+        "gain": 1.0,
+        "sampleZones": [
+          {
+            "sampleName": "harp_B1",
+            "rootSemitone": -25,
+            "lowSemitone": -60,
+            "highSemitone": -24
+          },
+          {
+            "sampleName": "harp_D2",
+            "rootSemitone": -22,
+            "lowSemitone": -23,
+            "highSemitone": -21
+          },
+          {
+            "sampleName": "harp_F2",
+            "rootSemitone": -19,
+            "lowSemitone": -20,
+            "highSemitone": -17
+          },
+          {
+            "sampleName": "harp_A2",
+            "rootSemitone": -15,
+            "lowSemitone": -16,
+            "highSemitone": -12
+          },
+          {
+            "sampleName": "harp_E3",
+            "rootSemitone": -8,
+            "lowSemitone": -11,
+            "highSemitone": -7
+          },
+          {
+            "sampleName": "harp_G3",
+            "rootSemitone": -5,
+            "lowSemitone": -6,
+            "highSemitone": -3
+          },
+          {
+            "sampleName": "harp_B3",
+            "rootSemitone": -1,
+            "lowSemitone": -2,
+            "highSemitone": 0
+          },
+          {
+            "sampleName": "harp_D4",
+            "rootSemitone": 2,
+            "lowSemitone": 1,
+            "highSemitone": 3
+          },
+          {
+            "sampleName": "harp_F4",
+            "rootSemitone": 5,
+            "lowSemitone": 4,
+            "highSemitone": 7
+          },
+          {
+            "sampleName": "harp_A4",
+            "rootSemitone": 9,
+            "lowSemitone": 8,
+            "highSemitone": 10
+          },
+          {
+            "sampleName": "harp_C5",
+            "rootSemitone": 12,
+            "lowSemitone": 11,
+            "highSemitone": 14
+          },
+          {
+            "sampleName": "harp_E5",
+            "rootSemitone": 16,
+            "lowSemitone": 15,
+            "highSemitone": 67
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Soprano Recorder",
+    "durationSeconds": 0.5118,
+    "normalizePeak": 0.9,
+    "sustainedByNoteLength": false,
+    "layers": [
+      {
+        "label": "Soprano Recorder",
+        "gain": 1.0,
+        "sampleZones": [
+          {
+            "sampleName": "recorder_C4",
+            "rootSemitone": 0,
+            "lowSemitone": -60,
+            "highSemitone": 1
+          },
+          {
+            "sampleName": "recorder_D4",
+            "rootSemitone": 2,
+            "lowSemitone": 2,
+            "highSemitone": 3
+          },
+          {
+            "sampleName": "recorder_E4",
+            "rootSemitone": 4,
+            "lowSemitone": 4,
+            "highSemitone": 5
+          },
+          {
+            "sampleName": "recorder_Fs4",
+            "rootSemitone": 6,
+            "lowSemitone": 6,
+            "highSemitone": 7
+          },
+          {
+            "sampleName": "recorder_Gs4",
+            "rootSemitone": 8,
+            "lowSemitone": 8,
+            "highSemitone": 9
+          },
+          {
+            "sampleName": "recorder_As4",
+            "rootSemitone": 10,
+            "lowSemitone": 10,
+            "highSemitone": 11
+          },
+          {
+            "sampleName": "recorder_C5",
+            "rootSemitone": 12,
+            "lowSemitone": 12,
+            "highSemitone": 13
+          },
+          {
+            "sampleName": "recorder_D5",
+            "rootSemitone": 14,
+            "lowSemitone": 14,
+            "highSemitone": 15
+          },
+          {
+            "sampleName": "recorder_E5",
+            "rootSemitone": 16,
+            "lowSemitone": 16,
+            "highSemitone": 67
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Frame Drum",
+    "durationSeconds": 0.9,
+    "normalizePeak": 0.9,
+    "sustainedByNoteLength": false,
+    "layers": [
+      {
+        "label": "Frame Drum",
+        "gain": 1.0,
+        "sampleZones": [
+          {
+            "sampleName": "framedrum_1",
+            "rootSemitone": 0,
+            "lowSemitone": -60,
+            "highSemitone": 67,
+            "sampleVariants": [
+              "framedrum_1",
+              "framedrum_2",
+              "framedrum_3",
+              "framedrum_4"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

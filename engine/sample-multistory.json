@@ -1,0 +1,30 @@
+{
+  "rooms": [
+    {
+      "theme": "level0",
+      "position": [0, 0, 0],
+      "rotation": [0, 0, 0],
+      "size": [4, 3, 4],
+      "openings": { "north": false, "south": false, "east": true, "west": false }
+    },
+    {
+      "theme": "level34",
+      "position": [8, 3, 0],
+      "rotation": [0, 0, 0],
+      "size": [4, 3, 4],
+      "openings": { "north": false, "south": false, "east": false, "west": true }
+    }
+  ],
+  "furniture": [],
+  "parts": [],
+  "ramps": [
+    {
+      "position": [2, 0, 0],
+      "rotation": [0, 1.5707963267948966, 0],
+      "length": 4,
+      "width": 1.5,
+      "rise": 3,
+      "steps": 12
+    }
+  ]
+}

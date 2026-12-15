@@ -1,0 +1,186 @@
+{
+ "version": 1,
+ "name": "Dock layouts (example presets: laying out, painting, scripting; edit or delete freely, nothing depends on this file)",
+ "pages": {
+  "level/Build": {
+   "root": {
+    "split": "h",
+    "ratios": [
+     0.3,
+     0.7
+    ],
+    "children": [
+     {
+      "tabs": [
+       "3d.sidebar"
+      ]
+     },
+     {
+      "split": "v",
+      "ratios": [
+       0.74,
+       0.26
+      ],
+      "children": [
+       {
+        "tabs": [
+         "3d.viewport"
+        ]
+       },
+       {
+        "tabs": [
+         "3d.panel"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "floating": [],
+   "closed": []
+  },
+  "art2d/Tiles": {
+   "root": {
+    "split": "h",
+    "ratios": [
+     0.3,
+     0.7
+    ],
+    "children": [
+     {
+      "tabs": [
+       "2d.sidebar",
+       "2d.panel"
+      ],
+      "active": "2d.sidebar"
+     },
+     {
+      "tabs": [
+       "2d.viewport"
+      ]
+     }
+    ]
+   },
+   "floating": [],
+   "closed": []
+  },
+  "art2d/Pixel canvas": {
+   "root": {
+    "split": "h",
+    "ratios": [
+     0.28,
+     0.72
+    ],
+    "children": [
+     {
+      "tabs": [
+       "2d.sidebar"
+      ]
+     },
+     {
+      "tabs": [
+       "window.pixel-canvas"
+      ]
+     }
+    ]
+   },
+   "floating": [],
+   "closed": []
+  },
+  "logic/Scripts": {
+   "root": {
+    "split": "h",
+    "ratios": [
+     0.27,
+     0.73
+    ],
+    "children": [
+     {
+      "split": "v",
+      "ratios": [
+       0.6,
+       0.4
+      ],
+      "children": [
+       {
+        "tabs": [
+         "scripts.sidebar"
+        ]
+       },
+       {
+        "tabs": [
+         "scripts.panel"
+        ]
+       }
+      ]
+     },
+     {
+      "tabs": [
+       "scripts.viewport"
+      ]
+     }
+    ]
+   },
+   "floating": [],
+   "closed": []
+  },
+  "level/Scene": {
+   "root": {
+    "split": "h",
+    "ratios": [
+     0.2,
+     0.5,
+     0.3
+    ],
+    "children": [
+     {
+      "tabs": [
+       "scene-tree"
+      ]
+     },
+     {
+      "tabs": [
+       "3d.viewport"
+      ]
+     },
+     {
+      "tabs": [
+       "inspector"
+      ]
+     }
+    ]
+   },
+   "floating": [],
+   "closed": []
+  },
+  "art2d/Objects": {
+   "root": {
+    "split": "h",
+    "ratios": [
+     0.2,
+     0.5,
+     0.3
+    ],
+    "children": [
+     {
+      "tabs": [
+       "scene-tree"
+      ]
+     },
+     {
+      "tabs": [
+       "2d.viewport"
+      ]
+     },
+     {
+      "tabs": [
+       "inspector"
+      ]
+     }
+    ]
+   },
+   "floating": [],
+   "closed": []
+  }
+ }
+}
