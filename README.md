@@ -1,6 +1,6 @@
 # Egressa: release builds
 
-Version 2.18.86. Linux x86-64 builds of the game host and the editor, with the data they load at start-up.
+Version 2.18.87. Linux x86-64 builds of the game host and the editor, with the data they load at start-up.
 
 ## Run
 
